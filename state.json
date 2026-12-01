@@ -609,8 +609,6 @@
   },
   "phap-luat": {
     "seen": [
-      "https://vnexpress.net/man-kich-cua-hieu-truong-muon-ru-bo-ban-gai-mang-thai-5143076.html",
-      "https://vnexpress.net/chuyen-vu-tap-doan-duong-dong-ton-kho-am-123-trieu-lit-xang-dau-sang-bo-cong-an-5143022.html",
       "https://vnexpress.net/lo-nop-tien-vao-khoa-hoc-lam-giau-doi-lai-bang-cach-nao-5141585.html",
       "https://vnexpress.net/lam-vien-giam-can-bang-bot-mi-3-nguoi-bi-bat-5143144.html",
       "https://vnexpress.net/lo-duong-day-1-27-trieu-binh-chua-chay-gia-tu-mot-khach-hang-5143132.html",
@@ -908,7 +906,9 @@
       "https://vnexpress.net/29-nguoi-viet-va-nuoc-ngoai-bi-bat-tai-song-bac-trong-khach-san-5151151.html",
       "https://vnexpress.net/ba-duong-day-mua-ban-than-gia-toi-1-5-ty-dong-o-tp-hcm-bi-bat-5151166.html",
       "https://vnexpress.net/ban-3-phu-nu-o-hai-phong-nghi-pham-bi-bat-tai-hien-truong-5151172.html",
-      "https://vnexpress.net/bi-bat-vi-danh-nguoi-ban-trai-cay-o-cho-5151161.html"
+      "https://vnexpress.net/bi-bat-vi-danh-nguoi-ban-trai-cay-o-cho-5151161.html",
+      "https://vnexpress.net/bi-mat-hai-vu-sat-hai-chong-cua-nguoi-dep-quan-bar-nhat-ban-5151160.html",
+      "https://vnexpress.net/nhieu-tuong-cap-cuc-cua-bo-cong-an-nhan-nhiem-vu-moi-5151190.html"
     ]
   },
   "giao-duc": {
@@ -1825,7 +1825,6 @@
   },
   "suc-khoe": {
     "seen": [
-      "https://vnexpress.net/5-thoi-quen-an-uong-co-the-khien-ban-nhanh-gia-5147779.html",
       "https://vnexpress.net/chuyen-gia-my-chi-ra-5-quan-niem-sai-lam-khi-phong-chong-ung-thu-5148067.html",
       "https://vnexpress.net/su-dung-may-tinh-nhieu-gio-co-gay-sam-da-5148054.html",
       "https://vnexpress.net/co-uong-du-8-coc-nuoc-moi-ngay-thoi-quen-tot-hay-ganh-nang-cho-than-5147818.html",
@@ -2124,7 +2123,8 @@
       "https://vnexpress.net/chien-luoc-mo-rong-hien-dien-tai-my-cua-nutifood-5149243.html",
       "https://vnexpress.net/y-bac-si-phan-doi-cach-tinh-phu-cap-uu-dai-nghe-bo-y-te-ra-soat-lai-5150902.html",
       "https://vnexpress.net/muc-sinh-tp-hcm-thap-nhat-nuoc-nguoi-tre-hien-ke-go-kho-5150918.html",
-      "https://vnexpress.net/dieu-gi-xay-ra-voi-nao-bo-khi-an-hat-oc-cho-5150897.html"
+      "https://vnexpress.net/dieu-gi-xay-ra-voi-nao-bo-khi-an-hat-oc-cho-5150897.html",
+      "https://vnexpress.net/phat-380-trieu-dong-thu-hoi-giay-chung-nhan-ban-hang-da-cap-cua-seacret-5151192.html"
     ]
   },
   "du-lich": {
