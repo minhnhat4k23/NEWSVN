@@ -305,8 +305,6 @@
   },
   "the-gioi": {
     "seen": [
-      "https://vnexpress.net/de-nhat-phu-nhan-han-quoc-gay-chu-y-vi-cu-chi-am-ap-o-trung-quoc-5146461.html",
-      "https://vnexpress.net/lanh-dao-nga-my-trung-sap-hop-ba-ben-lan-dau-tien-5146594.html",
       "https://vnexpress.net/ben-trong-tui-qua-trung-quoc-tang-phong-vien-du-apec-5146534.html",
       "https://vnexpress.net/son-trang-38-ha-to-chuc-cuoc-gap-thuong-dinh-lich-su-my-nga-trung-5146565.html",
       "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-neu-ba-dinh-huong-phat-huy-vai-tro-cua-apec-5146587.html",
@@ -604,12 +602,13 @@
       "https://vnexpress.net/phao-dai-boc-thep-dua-ong-kim-jong-un-toi-bac-kinh-5150816.html",
       "https://vnexpress.net/chien-ham-ba-than-bi-an-cua-trung-quoc-xuat-hien-tren-anh-ve-tinh-5150928.html",
       "https://vnexpress.net/cuu-phat-ngon-vien-nha-trang-dang-anh-hanh-phuc-cung-nguoi-chong-lon-hon-32-tuoi-5150859.html",
-      "https://vnexpress.net/ong-trump-co-the-cat-quan-he-voi-ong-netanyahu-neu-israel-tan-cong-iran-5150873.html"
+      "https://vnexpress.net/ong-trump-co-the-cat-quan-he-voi-ong-netanyahu-neu-israel-tan-cong-iran-5150873.html",
+      "https://vnexpress.net/ukraine-phong-toa-loat-cau-o-kiev-truoc-don-tap-kich-ten-lua-cua-nga-5150996.html",
+      "https://vnexpress.net/ong-kim-den-bac-kinh-lan-dau-tham-cap-nha-nuoc-toi-trung-quoc-5151023.html"
     ]
   },
   "phap-luat": {
     "seen": [
-      "https://vnexpress.net/van-phong-hang-xe-trung-quoc-bi-kham-xet-giua-tranh-chap-voi-land-rover-5142910.html",
       "https://vnexpress.net/cho-giam-doc-vay-dao-han-nhieu-nguoi-bi-lua-tien-ty-5142937.html",
       "https://vnexpress.net/thanh-tra-chinh-phu-kien-nghi-cong-khai-gia-ban-xang-dau-toan-he-thong-5142925.html",
       "https://vnexpress.net/sep-trong-vu-nhan-hoi-lo-o-so-y-te-ha-noi-doi-mat-7-8-nam-tu-5143033.html",
@@ -908,7 +907,8 @@
       "https://vnexpress.net/nho-ba-truong-my-lan-tac-dong-vay-4-000-ty-dong-chu-tich-bmc-bi-truy-to-5150972.html",
       "https://vnexpress.net/can-bo-ngan-hang-lua-nhieu-nguoi-vi-thua-vang-ao-ca-do-5150980.html",
       "https://vnexpress.net/nguoi-dan-ong-trung-quoc-hen-xem-can-ho-khong-che-chu-nha-cuop-tai-san-5151010.html",
-      "https://vnexpress.net/nhieu-nguoi-nem-ban-ghe-duoi-danh-nhau-nao-loan-5151019.html"
+      "https://vnexpress.net/nhieu-nguoi-nem-ban-ghe-duoi-danh-nhau-nao-loan-5151019.html",
+      "https://vnexpress.net/hai-lan-hen-xem-can-ho-roi-khong-che-chu-nha-cuop-tai-san-5151010.html"
     ]
   },
   "giao-duc": {
@@ -1217,7 +1217,6 @@
   },
   "khoa-hoc-cong-nghe": {
     "seen": [
-      "https://vnexpress.net/mo-hinh-anthropic-cai-tien-nhanh-gap-doi-nho-ai-5141690.html",
       "https://vnexpress.net/tdm-neo-hybrid-tai-nghe-bien-hinh-thanh-loa-di-dong-5142001.html",
       "https://vnexpress.net/xet-chon-nha-khoa-hoc-viet-du-dai-hoi-nha-khoa-hoc-tre-tai-nga-5142104.html",
       "https://vnexpress.net/dan-am-thanh-trieu-usd-tai-vietnam-high-end-show-2026-5142130.html",
@@ -1516,7 +1515,8 @@
       "https://vnexpress.net/mo-hinh-openai-co-the-giai-ma-mot-bi-an-lich-su-5150840.html",
       "https://vnexpress.net/vanuatu-viet-nam-mo-rong-hop-tac-khoa-hoc-cong-nghe-ha-tang-so-5150895.html",
       "https://vnexpress.net/sap-co-them-tuyen-cap-quang-bien-tu-nhan-tai-viet-nam-5150960.html",
-      "https://vnexpress.net/vinfuture-ket-noi-gioi-nghien-cuu-viet-nam-voi-chuyen-gia-quoc-te-5151006.html"
+      "https://vnexpress.net/vinfuture-ket-noi-gioi-nghien-cuu-viet-nam-voi-chuyen-gia-quoc-te-5151006.html",
+      "https://vnexpress.net/robot-hinh-nguoi-trung-quoc-lam-8-tieng-thay-pin-30-giay-5150973.html"
     ]
   },
   "kinh-doanh": {
