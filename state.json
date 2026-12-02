@@ -305,9 +305,6 @@
   },
   "the-gioi": {
     "seen": [
-      "https://vnexpress.net/thu-tuong-thai-lan-noi-tieng-quang-dong-khi-du-apec-5146962.html",
-      "https://vnexpress.net/my-tim-mua-the-nho-tu-thap-nien-90-cho-tiem-kich-f-22-5146963.html",
-      "https://vnexpress.net/khoanh-khac-the-hien-tinh-cam-cua-vo-chong-ong-tap-tai-apec-5146758.html",
       "https://vnexpress.net/nga-tap-kich-lon-chua-tung-thay-nham-vao-loat-cau-o-kiev-5146964.html",
       "https://vnexpress.net/chuyen-co-ong-trump-lap-ky-luc-khi-tro-ve-tu-trung-quoc-5147045.html",
       "https://vnexpress.net/4-ngay-tong-bi-thu-chu-tich-nuoc-to-lam-cong-du-trung-quoc-5147091.html",
@@ -604,15 +601,14 @@
       "https://vnexpress.net/nu-nghi-si-an-do-bo-do-nghi-thuc-cuoi-de-du-hop-quoc-hoi-5151284.html",
       "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-chu-tri-le-don-tong-thong-belarus-5151469.html",
       "https://vnexpress.net/ong-tap-ong-kim-thuong-tra-tai-trung-nam-hai-5151463.html",
-      "https://vnexpress.net/ong-trump-ca-ngoi-qua-tu-tong-thong-azerbaijan-la-kiet-tac-5151478.html"
+      "https://vnexpress.net/ong-trump-ca-ngoi-qua-tu-tong-thong-azerbaijan-la-kiet-tac-5151478.html",
+      "https://vnexpress.net/ten-lua-houthi-danh-trung-don-vi-yemen-o-arab-saudi-60-nguoi-chet-5151152.html",
+      "https://vnexpress.net/cach-trung-quoc-chao-don-ong-kim-trong-chuyen-tham-cap-nha-nuoc-dau-tien-5151271.html",
+      "https://vnexpress.net/my-canh-bao-nguy-co-chien-su-ukraine-di-can-sang-chau-au-5151598.html"
     ]
   },
   "phap-luat": {
     "seen": [
-      "https://vnexpress.net/cuu-chu-tich-dong-nai-giao-dat-trai-luat-cho-doanh-nghiep-thiet-hai-117-ty-dong-5143437.html",
-      "https://vnexpress.net/thieu-nu-duoc-giai-cuu-nho-tin-nhan-bi-mat-sau-500-ngay-bi-bat-coc-5143485.html",
-      "https://vnexpress.net/giang-ho-mang-binh-troc-bi-khoi-to-5143518.html",
-      "https://vnexpress.net/nam-sinh-bi-ban-tha-xuong-song-sau-tai-nan-giao-thong-5143517.html",
       "https://vnexpress.net/cuu-pho-phong-so-y-te-ha-noi-bi-phat-8-nam-tu-vi-nhan-tien-nhieu-hieu-thuoc-5143511.html",
       "https://vnexpress.net/hai-me-con-hoang-bao-bi-bo-bua-lay-vang-5143557.html",
       "https://vnexpress.net/loi-thu-toi-muon-mang-cua-ke-u-me-khi-ngoai-tinh-5143550.html",
@@ -908,7 +904,11 @@
       "https://vnexpress.net/cuu-chu-tich-bmc-lay-tien-cong-ty-mua-14-lo-dat-tra-no-18-biet-thu-lo-cho-con-rieng-5151356.html",
       "https://vnexpress.net/nguoi-me-bi-lua-885-trieu-dong-khi-tim-lop-hoc-ky-chien-si-cho-con-5151506.html",
       "https://vnexpress.net/nguoi-hai-lan-tong-nga-csgt-o-nha-trang-bi-bat-5151566.html",
-      "https://vnexpress.net/shark-binh-bi-truy-to-ba-toi-danh-trong-vu-an-thu-hai-5151588.html"
+      "https://vnexpress.net/shark-binh-bi-truy-to-ba-toi-danh-trong-vu-an-thu-hai-5151588.html",
+      "https://vnexpress.net/cho-shark-thuy-muon-nha-cu-ong-8-nam-doi-khong-duoc-5151536.html",
+      "https://vnexpress.net/nguoi-danh-tieu-thuong-ban-trai-cay-o-cho-bi-khoi-to-5151613.html",
+      "https://vnexpress.net/nhom-thanh-thieu-nien-ruot-duoi-cam-kiem-chem-nguoi-o-hue-5151542.html",
+      "https://vnexpress.net/ong-chu-xang-dau-thanh-binh-bi-khoi-to-5151627.html"
     ]
   },
   "giao-duc": {
@@ -2737,7 +2737,6 @@
   },
   "tam-su": {
     "seen": [
-      "https://vnexpress.net/yeu-nguoi-phu-nu-co-chong-con-du-toi-la-trai-tan-5133340.html",
       "https://vnexpress.net/khong-ngo-chong-toi-67-tuoi-roi-con-hu-don-nhu-vay-5133331.html",
       "https://vnexpress.net/ban-trai-rat-tot-nhung-luong-qua-thap-khong-tien-thu-5133499.html",
       "https://vnexpress.net/toi-muon-ban-trai-tang-mon-qua-co-ca-gia-tri-vat-chat-va-tinh-than-5133542.html",
@@ -3036,7 +3035,8 @@
       "https://vnexpress.net/vo-khong-chiu-di-lam-lai-du-cac-con-da-lon-5151306.html",
       "https://vnexpress.net/that-vong-vi-di-nhat-bay-nam-toi-chi-tich-luy-duoc-gan-500-trieu-5141569.html",
       "https://vnexpress.net/nguoi-chong-mau-muc-cua-toi-am-tham-qua-lai-voi-tinh-dau-5151454.html",
-      "https://vnexpress.net/ghen-ti-khi-thay-ban-be-co-nguoi-bo-tinh-cam-5151455.html"
+      "https://vnexpress.net/ghen-ti-khi-thay-ban-be-co-nguoi-bo-tinh-cam-5151455.html",
+      "https://vnexpress.net/chong-bat-toi-dong-vai-nguoi-vo-hanh-phuc-truoc-mat-moi-nguoi-5151540.html"
     ]
   },
   "tam-su-2": {
