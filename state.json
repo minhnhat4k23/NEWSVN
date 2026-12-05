@@ -1,8 +1,6 @@
 {
   "thoi-su": {
     "seen": [
-      "https://vnexpress.net/nha-may-giay-hang-tram-trieu-usd-o-can-tho-sap-mai-sau-chay-5146835.html",
-      "https://vnexpress.net/cuoc-chien-bao-ve-hai-phong-80-nam-truoc-5146712.html",
       "https://vnexpress.net/tau-ho-ve-ten-lua-tang-hinh-an-do-cap-cang-tien-sa-5146988.html",
       "https://vnexpress.net/lao-dong-nuoc-ngoai-duoc-tra-them-1-tien-luong-thay-bao-hiem-that-nghiep-5146982.html",
       "https://vnexpress.net/viet-nam-dat-muc-tieu-tro-thanh-dien-hinh-ve-tai-hoang-da-o-chau-a-5146957.html",
@@ -300,7 +298,9 @@
       "https://vnexpress.net/nhom-nao-duoc-dong-bhxh-mot-lan-cho-thoi-gian-thieu-de-huong-luong-huu-5152209.html",
       "https://vnexpress.net/220-ha-dat-vang-vung-tau-paradise-truoc-ngay-thu-hoi-5151745.html",
       "https://vnexpress.net/nghi-no-khi-gas-gay-sap-nha-o-tp-hcm-6-nguoi-bi-thuong-5152579.html",
-      "https://vnexpress.net/tuong-nut-toac-mai-do-sap-do-nghi-no-khi-gas-o-tp-hcm-5152600.html"
+      "https://vnexpress.net/tuong-nut-toac-mai-do-sap-do-nghi-no-khi-gas-o-tp-hcm-5152600.html",
+      "https://vnexpress.net/no-gay-sap-nha-o-tp-hcm-6-nguoi-bi-thuong-5152579.html",
+      "https://vnexpress.net/nha-nut-toac-mai-do-sap-sau-vu-chay-no-o-tp-hcm-5152600.html"
     ]
   },
   "the-gioi": {
@@ -1217,7 +1217,6 @@
   },
   "khoa-hoc-cong-nghe": {
     "seen": [
-      "https://vnexpress.net/bo-truong-vu-hai-quan-tra-loi-chat-van-5143663.html",
       "https://vnexpress.net/openai-trien-khai-he-thong-dung-khan-cap-ai-trong-35-giay-5143494.html",
       "https://vnexpress.net/bo-truong-vu-hai-quan-tra-loi-chat-van-5143663-tong-thuat.html",
       "https://vnexpress.net/phat-hien-loai-coc-mat-moi-5143783.html",
@@ -1516,7 +1515,8 @@
       "https://vnexpress.net/trao-giai-vinfuture-2026-5152442-tong-thuat.html",
       "https://vnexpress.net/startup-dung-ai-xac-dinh-gioi-tinh-phoi-ga-nhan-thuong-160-trieu-dong-5152520.html",
       "https://vnexpress.net/nu-hoang-bien-sau-91-tuoi-tron-doi-tham-hiem-dai-duong-5151203.html",
-      "https://vnexpress.net/hai-phong-dat-hang-startup-giai-bai-toan-ngap-ung-ket-xe-5152471.html"
+      "https://vnexpress.net/hai-phong-dat-hang-startup-giai-bai-toan-ngap-ung-ket-xe-5152471.html",
+      "https://vnexpress.net/con-dia-chan-de-doa-danh-sap-la-chan-bao-mat-internet-5152545.html"
     ]
   },
   "kinh-doanh": {
