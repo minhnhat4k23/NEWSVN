@@ -305,8 +305,6 @@
   },
   "the-gioi": {
     "seen": [
-      "https://vnexpress.net/ong-zelensky-nga-doi-chien-thuat-de-ngat-dien-cac-tinh-ukraine-5148027.html",
-      "https://vnexpress.net/khoanh-khac-xuong-tu-sat-ukraine-tap-kich-chien-ham-nga-o-libya-5148081.html",
       "https://vnexpress.net/song-sot-11-ngay-trong-rung-amazon-nho-qua-co-5147993.html",
       "https://vnexpress.net/ba-lan-cong-bo-mau-ten-lua-nga-xam-pham-khong-phan-5148104.html",
       "https://vnexpress.net/ong-trump-co-the-da-bi-ong-kim-jong-un-phot-lo-5148097.html",
@@ -604,13 +602,13 @@
       "https://vnexpress.net/ukraine-phat-trien-chien-thuat-phalanx-de-pha-the-be-tac-chien-truong-5152406.html",
       "https://vnexpress.net/jensen-huang-sap-dieu-tran-truoc-uy-ban-tinh-bao-ha-vien-my-5152581.html",
       "https://vnexpress.net/tiem-kich-f-16-my-roi-o-hormuz-co-kha-nang-bi-iran-ban-ha-5152586.html",
-      "https://vnexpress.net/ong-putin-khong-du-g20-tai-my-5152597.html"
+      "https://vnexpress.net/ong-putin-khong-du-g20-tai-my-5152597.html",
+      "https://vnexpress.net/jensen-huang-noi-khong-biet-khong-nho-260-lan-khi-dieu-tran-truoc-ha-vien-my-5152604.html",
+      "https://vnexpress.net/hai-me-con-thiet-mang-vi-bi-dan-cho-nha-tan-cong-5152607.html"
     ]
   },
   "phap-luat": {
     "seen": [
-      "https://vnexpress.net/ke-hanh-ha-con-rieng-cua-nguoi-tinh-do-bi-cao-nong-nay-5144360.html",
-      "https://vnexpress.net/khong-co-ten-trong-so-ho-khau-vo-mat-quyen-so-huu-nha-dat-5143043.html",
       "https://vnexpress.net/trom-dong-ho-7-4-ty-dong-roi-gui-tra-kem-thu-xin-loi-5144493.html",
       "https://vnexpress.net/ba-gia-toc-mafia-italy-gac-bo-hiem-khich-lap-lien-minh-quai-vat-3-dau-5144498.html",
       "https://vnexpress.net/tai-xe-oto-da-lien-tiep-vao-dau-nguoi-di-xe-may-sau-mau-thuan-5144611.html",
@@ -908,7 +906,9 @@
       "https://vnexpress.net/shark-thuy-co-chiec-rolex-cung-thao-ra-tra-nha-dau-tu-khi-bi-doi-tien-5152497.html",
       "https://vnexpress.net/chem-nguoi-o-xa-long-hai-5152553.html",
       "https://vnexpress.net/21-ngay-bi-bat-coc-thay-chong-cua-ba-chu-chuoi-khach-san-5152522.html",
-      "https://vnexpress.net/khong-xu-ly-tai-xe-tong-chet-nu-sinh-o-vinh-long-6-kiem-sat-vien-va-cong-an-bi-truy-to-5152613.html"
+      "https://vnexpress.net/khong-xu-ly-tai-xe-tong-chet-nu-sinh-o-vinh-long-6-kiem-sat-vien-va-cong-an-bi-truy-to-5152613.html",
+      "https://vnexpress.net/6-cuu-cong-an-kiem-sat-bi-truy-to-vu-khong-xu-ly-nguoi-tong-chet-nu-sinh-vinh-long-5152613.html",
+      "https://vnexpress.net/hai-em-ruot-shark-thuy-nguoi-thuyet-phuc-bi-hai-giao-nha-nguoi-ky-giay-5152575.html"
     ]
   },
   "giao-duc": {
@@ -1521,7 +1521,6 @@
   },
   "kinh-doanh": {
     "seen": [
-      "https://vnexpress.net/nang-nguong-doanh-thu-xac-dinh-doanh-nghiep-nho-va-vua-len-400-ty-dong-5146872.html",
       "https://vnexpress.net/apec-mo-co-hoi-de-viet-nam-don-von-chat-luong-cao-tien-sau-vao-chuoi-cung-ung-toan-cau-5146785.html",
       "https://vnexpress.net/c-p-viet-nam-thuc-day-nong-nghiep-ben-vung-tai-cop31-5146591.html",
       "https://vnexpress.net/moi-luong-vang-mieng-giam-manh-toi-4-trieu-dong-5146938.html",
@@ -1820,7 +1819,8 @@
       "https://vnexpress.net/ha-noi-tinh-lay-von-tu-dau-de-phat-trien-mang-luoi-metro-5150543.html",
       "https://vnexpress.net/gia-vang-the-gioi-tiep-tuc-tang-len-sat-3-800-usd-5152592.html",
       "https://vnexpress.net/sony-viet-nam-nganh-dien-tu-tieu-dung-co-du-dia-dai-han-5128012.html",
-      "https://vnexpress.net/jensen-huang-mat-10-ty-usd-sau-phien-dieu-tran-5152601.html"
+      "https://vnexpress.net/jensen-huang-mat-10-ty-usd-sau-phien-dieu-tran-5152601.html",
+      "https://vnexpress.net/shb-trien-khai-thanh-toan-qua-apple-pay-cho-chu-the-mastercard-5152487.html"
     ]
   },
   "suc-khoe": {
