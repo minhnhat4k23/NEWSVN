@@ -1,10 +1,6 @@
 {
   "thoi-su": {
     "seen": [
-      "https://vnexpress.net/12-du-an-lien-quan-tap-doan-muong-thanh-se-duoc-xu-ly-the-nao-5147720.html",
-      "https://vnexpress.net/kinh-te-bac-co-hoi-tu-16-5-trieu-nguoi-cao-tuoi-5147144.html",
-      "https://vnexpress.net/1-3-trieu-nguoi-dan-toc-thieu-so-duoc-ho-tro-70-tien-dong-bhyt-5147890.html",
-      "https://vnexpress.net/tp-hcm-dat-muc-tieu-vao-nhom-100-thanh-pho-dang-song-tren-the-gioi-5147930.html",
       "https://vnexpress.net/truc-thang-keo-co-tren-bau-troi-ha-noi-5148004.html",
       "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-xay-dung-xa-hoi-ma-long-nhan-ai-tro-thanh-nep-song-5148026.html",
       "https://vnexpress.net/hai-phong-khoi-cong-nha-may-vat-lieu-tinh-khiet-tu-dat-hiem-5148076.html",
@@ -300,7 +296,11 @@
       "https://vnexpress.net/chu-tich-quoc-hoi-luat-khong-chi-mo-duong-ma-phai-sua-duong-5153115.html",
       "https://vnexpress.net/dong-nai-tinh-dieu-chinh-dia-gioi-15-phuong-xa-lap-khu-kinh-te-dac-biet-5153098.html",
       "https://vnexpress.net/tp-hcm-lan-dau-thu-ngan-sach-vuot-mot-trieu-ty-dong-5153150.html",
-      "https://vnexpress.net/viet-nam-uu-tien-tang-nang-suat-tai-apec-2027-5153197.html"
+      "https://vnexpress.net/viet-nam-uu-tien-tang-nang-suat-tai-apec-2027-5153197.html",
+      "https://vnexpress.net/nhieu-huong-di-qua-nut-giao-an-phu-thay-doi-5153212.html",
+      "https://vnexpress.net/ha-noi-thay-gan-2-300-bien-ten-duong-pho-theo-mau-moi-5153180.html",
+      "https://vnexpress.net/giua-dong-mien-bac-nong-ky-luc-5153246.html",
+      "https://vnexpress.net/san-bay-gia-binh-duoc-dieu-chinh-quy-hoach-bo-sung-duong-lan-5153177.html"
     ]
   },
   "the-gioi": {
@@ -1521,7 +1521,6 @@
   },
   "kinh-doanh": {
     "seen": [
-      "https://vnexpress.net/ngan-hang-rao-ban-hai-khoan-no-hon-25-ty-dong-cua-ong-le-hai-tra-5147249.html",
       "https://vnexpress.net/pnj-tra-tien-mua-lai-vang-trong-mot-ngay-kim-cuong-van-cho-4-thang-5147256.html",
       "https://vnexpress.net/vi-sao-gia-vang-the-gioi-lien-tuc-giam-5147111.html",
       "https://vnexpress.net/gia-vang-the-gioi-ve-sat-3-500-usd-5147287.html",
@@ -1820,13 +1819,12 @@
       "https://vnexpress.net/chung-khoan-my-sap-co-phien-dau-tien-giao-dich-23-gio-mot-ngay-5152985.html",
       "https://vnexpress.net/co-nen-bat-day-co-phieu-da-giam-50-5152403.html",
       "https://vnexpress.net/chuyen-gia-nghieng-ve-kich-ban-gia-vang-di-len-tuan-nay-5152923.html",
-      "https://vnexpress.net/vi-sao-chung-khoan-chua-bung-no-du-lai-suat-tiet-kiem-dan-ha-nhiet-5153059.html"
+      "https://vnexpress.net/vi-sao-chung-khoan-chua-bung-no-du-lai-suat-tiet-kiem-dan-ha-nhiet-5153059.html",
+      "https://vnexpress.net/vcci-doanh-nghiep-lam-dung-huong-dan-van-bi-truy-thu-thue-chiu-phat-5153164.html"
     ]
   },
   "suc-khoe": {
     "seen": [
-      "https://vnexpress.net/bac-si-chi-ra-dau-hieu-tre-di-ung-dam-sua-bo-5150019.html",
-      "https://vnexpress.net/luu-y-khi-dung-chuot-mi-de-tranh-hai-mat-5149992.html",
       "https://vnexpress.net/bac-si-chi-cach-che-bien-loai-rau-binh-dan-giu-tron-chat-chong-ung-thu-5150089.html",
       "https://vnexpress.net/uong-sinh-to-rau-cu-thay-com-co-tot-cho-co-the-5149946.html",
       "https://vnexpress.net/kham-tien-hon-nhan-chang-trai-phat-hien-mang-bo-gene-phu-nu-5150110.html",
@@ -2124,7 +2122,9 @@
       "https://vnexpress.net/thoi-quen-xau-truoc-ngu-co-the-lam-tang-nguy-co-dot-quy-5153087.html",
       "https://vnexpress.net/ngoi-li-10-tieng-moi-ngay-nguoi-dang-ong-mang-qua-bom-trong-mach-mau-5153134.html",
       "https://vnexpress.net/ngoi-li-10-tieng-moi-ngay-nguoi-dan-ong-mang-qua-bom-trong-mach-mau-5153134.html",
-      "https://vnexpress.net/bac-si-nhat-chi-8-ty-dong-tham-my-den-muc-liet-cam-giac-ho-mi-khi-ngu-5153145.html"
+      "https://vnexpress.net/bac-si-nhat-chi-8-ty-dong-tham-my-den-muc-liet-cam-giac-ho-mi-khi-ngu-5153145.html",
+      "https://vnexpress.net/ung-thu-gan-di-can-tu-u-long-nguc-5153095.html",
+      "https://vnexpress.net/chan-thuong-chan-bat-ngo-phat-hien-benh-tieu-duong-5153094.html"
     ]
   },
   "du-lich": {
