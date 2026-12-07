@@ -609,8 +609,6 @@
   },
   "phap-luat": {
     "seen": [
-      "https://vnexpress.net/huan-luyen-vien-ban-sung-olympic-hau-toa-vi-buon-lau-sung-5144776.html",
-      "https://vnexpress.net/ong-ha-hai-duoc-bau-lam-chu-nhiem-doan-luat-su-tp-hcm-5144860.html",
       "https://vnexpress.net/ke-co-3-tien-an-bi-bat-vi-ham-hai-nguoi-phu-nu-tan-tat-5144875.html",
       "https://vnexpress.net/nhan-vien-ban-oto-gia-tin-nhan-ke-toan-lua-tien-khach-hang-5144907.html",
       "https://vnexpress.net/bi-bat-vi-dung-he-thong-bitharvest-de-kinh-doanh-da-cap-5144906.html",
@@ -908,7 +906,9 @@
       "https://vnexpress.net/hat-csgt-len-nap-capo-tai-xe-bo-chay-300-met-5153038.html",
       "https://vnexpress.net/vu-sat-hai-nu-trieu-phu-va-cuoc-chien-quyen-luc-trong-gia-toc-5153040.html",
       "https://vnexpress.net/shark-thuy-bi-de-nghi-an-chung-than-5152118.html",
-      "https://vnexpress.net/tai-sao-shark-thuy-chi-phai-boi-thuong-hon-5-790-ty-dong-5153228.html"
+      "https://vnexpress.net/tai-sao-shark-thuy-chi-phai-boi-thuong-hon-5-790-ty-dong-5153228.html",
+      "https://vnexpress.net/tai-sao-shark-thuy-chi-phai-boi-thuong-68-hau-qua-vu-an-5153228.html",
+      "https://vnexpress.net/quan-giao-o-my-bi-bat-va-sa-thai-chi-vai-gio-sau-le-tot-nghiep-5153190.html"
     ]
   },
   "giao-duc": {
@@ -1217,7 +1217,6 @@
   },
   "khoa-hoc-cong-nghe": {
     "seen": [
-      "https://vnexpress.net/no-hat-nhan-o-do-cao-500-km-co-the-xoa-so-99-ve-tinh-tren-quy-dao-5144393.html",
       "https://vnexpress.net/hinh-dung-ve-thiet-ke-smartphone-man-hinh-cuon-samsung-5144067.html",
       "https://vnexpress.net/microsoft-chua-the-xac-dinh-thoi-gian-khoi-phuc-hoan-toan-5144522.html",
       "https://vnexpress.net/nvidia-tiep-can-ceo-arm-de-tim-nguoi-thay-the-5144336.html",
@@ -1516,14 +1515,12 @@
       "https://vnexpress.net/trung-quoc-lan-dau-lay-mau-tieu-hanh-tinh-5153066.html",
       "https://vnexpress.net/ky-su-cong-nghe-chi-nghin-usd-thue-nguoi-day-tan-gai-5152233.html",
       "https://vnexpress.net/ky-su-cong-nghe-chi-nghin-usd-thue-nguoi-day-noi-chuyen-voi-nu-gioi-5152233.html",
-      "https://vnexpress.net/bo-truong-vu-hai-quan-bai-toan-lon-cua-khoa-hoc-co-the-bat-dau-tu-mot-dieu-rat-gan-5153217.html"
+      "https://vnexpress.net/bo-truong-vu-hai-quan-bai-toan-lon-cua-khoa-hoc-co-the-bat-dau-tu-mot-dieu-rat-gan-5153217.html",
+      "https://vnexpress.net/mot-phan-van-ly-truong-thanh-dang-sut-lun-5153274.html"
     ]
   },
   "kinh-doanh": {
     "seen": [
-      "https://vnexpress.net/gia-vang-the-gioi-ve-sat-3-500-usd-5147287.html",
-      "https://vnexpress.net/momo-trien-khai-loat-uu-dai-trong-chuong-trinh-kich-cau-cua-tp-hcm-5147316.html",
-      "https://vnexpress.net/quoc-hoi-thong-qua-luat-dat-dai-sua-doi-5147332.html",
       "https://vnexpress.net/co-phieu-nvidia-anthropic-bi-ban-thao-5147289.html",
       "https://vnexpress.net/se-nghien-cuu-tinh-gia-dien-sinh-hoat-theo-khung-gio-5147315.html",
       "https://vnexpress.net/gia-vang-moi-nhat-hom-nay-ngay-21-11-5147347.html",
@@ -1820,7 +1817,10 @@
       "https://vnexpress.net/vi-sao-chung-khoan-chua-bung-no-du-lai-suat-tiet-kiem-dan-ha-nhiet-5153059.html",
       "https://vnexpress.net/vcci-doanh-nghiep-lam-dung-huong-dan-van-bi-truy-thu-thue-chiu-phat-5153164.html",
       "https://vnexpress.net/gia-usd-giam-manh-5153199.html",
-      "https://vnexpress.net/nguoi-nhat-thay-ong-co-gia-tho-vao-lanh-dao-thien-long-5153222.html"
+      "https://vnexpress.net/nguoi-nhat-thay-ong-co-gia-tho-vao-lanh-dao-thien-long-5153222.html",
+      "https://vnexpress.net/visit-vietnam-tro-thanh-ung-dung-dong-hanh-apec-2027-5153006.html",
+      "https://vnexpress.net/tp-hcm-lan-dau-thu-ngan-sach-hon-mot-trieu-ty-dong-5153150.html",
+      "https://vnexpress.net/nha-dau-tu-duoc-loi-gi-khi-pho-wall-giao-dich-ca-dem-5153256.html"
     ]
   },
   "suc-khoe": {
