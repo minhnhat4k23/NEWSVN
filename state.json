@@ -913,7 +913,6 @@
   },
   "giao-duc": {
     "seen": [
-      "https://vnexpress.net/rmit-danh-183-ty-dong-hoc-bong-cho-nam-2027-5141246.html",
       "https://vnexpress.net/lich-thi-hoc-sinh-gioi-quoc-gia-2026-chinh-thuc-cua-bo-giao-duc-va-dao-tao-5141662.html",
       "https://vnexpress.net/hai-sinh-vien-trung-iphone-17-nho-cham-di-xe-buyt-5141510.html",
       "https://vnexpress.net/tinh-thanh-nao-co-dia-diem-trong-bo-sach-kinh-dien-cua-isaac-newton-5141667.html",
@@ -1212,12 +1211,12 @@
       "https://vnexpress.net/xuong-thuc-hanh-600-m2-voi-xe-dat-hang-rieng-cho-sinh-vien-5148114.html",
       "https://vnexpress.net/loat-truong-o-hai-phong-qua-tai-vi-hoc-sinh-vung-ven-do-ve-5153576.html",
       "https://vnexpress.net/dai-hoc-dua-lot-tay-den-1-ty-dong-de-thu-hut-tien-si-giao-su-5138870.html",
-      "https://vnexpress.net/5-dai-hoc-lap-mang-luoi-ve-san-xuat-thong-minh-5153780.html"
+      "https://vnexpress.net/5-dai-hoc-lap-mang-luoi-ve-san-xuat-thong-minh-5153780.html",
+      "https://vnexpress.net/dong-cua-tat-ca-trung-tam-anh-ngu-ames-o-ha-noi-da-nang-nghe-an-5153837.html"
     ]
   },
   "khoa-hoc-cong-nghe": {
     "seen": [
-      "https://vnexpress.net/nguoi-ha-noi-trai-nghiem-kinh-thuc-te-hon-hop-tai-trien-lam-so-5144866.html",
       "https://vnexpress.net/loat-thach-thuc-de-bat-tang-tren-ten-lua-starship-bang-dua-gap-5144895.html",
       "https://vnexpress.net/looki-l1-camera-nhat-ky-ai-gia-6-9-trieu-dong-5144839.html",
       "https://vnexpress.net/tp-hcm-de-xuat-cho-doanh-nghiep-dung-mien-phi-du-lieu-mo-de-huan-luyen-ai-5144898.html",
@@ -1516,13 +1515,12 @@
       "https://vnexpress.net/nhung-hoat-dong-noi-bat-tai-techfest-2026-5153399.html",
       "https://vnexpress.net/ai-thuc-day-nhung-tien-bo-moi-trong-y-hoc-5153736.html",
       "https://vnexpress.net/hai-phong-lan-dau-san-xuat-thanh-cong-giong-ban-mai-quy-hiem-5153702.html",
-      "https://vnexpress.net/nasa-cong-bo-loat-anh-dau-tien-tu-kinh-vien-vong-4-3-ty-usd-5153698.html"
+      "https://vnexpress.net/nasa-cong-bo-loat-anh-dau-tien-tu-kinh-vien-vong-4-3-ty-usd-5153698.html",
+      "https://vnexpress.net/ket-noi-thuong-mai-xuyen-bien-gioi-phai-di-cung-cong-nghe-so-huu-tri-tue-5153786.html"
     ]
   },
   "kinh-doanh": {
     "seen": [
-      "https://vnexpress.net/dau-tay-trung-quoc-co-mau-vuot-nguong-thuoc-bao-ve-thuc-vat-gan-6-lan-5147587.html",
-      "https://vnexpress.net/jensen-huang-mat-gan-30-tai-san-sau-be-boi-ngoai-tinh-5147541.html",
       "https://vnexpress.net/bitcoin-co-luc-roi-con-17-000-usd-tren-mot-san-giao-dich-5147611.html",
       "https://vnexpress.net/tp-hcm-khanh-thanh-nha-may-thep-6-200-ty-dong-tai-phu-my-5147556.html",
       "https://vnexpress.net/cong-ty-bau-duc-muon-phat-hanh-400-ty-dong-trai-phieu-5147667.html",
@@ -1820,7 +1818,9 @@
       "https://vnexpress.net/giai-ngoai-hang-anh-co-the-sap-duoc-dat-cuoc-hop-phap-tai-viet-nam-5153743.html",
       "https://vnexpress.net/vinamilk-dan-dau-top-50-thuong-hieu-viet-voi-dinh-gia-3-32-ty-usd-5153793.html",
       "https://vnexpress.net/cong-ty-mot-nguoi-no-ro-o-trung-quoc-5153691.html",
-      "https://vnexpress.net/ceo-vietranstimex-lan-song-dau-tu-ha-tang-mo-co-hoi-cho-van-tai-sieu-trong-5153792.html"
+      "https://vnexpress.net/ceo-vietranstimex-lan-song-dau-tu-ha-tang-mo-co-hoi-cho-van-tai-sieu-trong-5153792.html",
+      "https://vnexpress.net/vietinbank-tang-den-29-000-dam-thuong-cho-chu-the-jcb-ultimate-vietnam-airlines-5153838.html",
+      "https://vnexpress.net/cac-dai-du-an-thuc-day-tang-truong-gdp-nhung-khong-nen-o-at-5153808.html"
     ]
   },
   "suc-khoe": {
@@ -2433,8 +2433,6 @@
   },
   "gia-dinh": {
     "seen": [
-      "https://vnexpress.net/cong-thuc-mon-ba-chi-om-chuoi-dau-5137121.html",
-      "https://vnexpress.net/nguoi-mau-nga-chon-o-lai-viet-nam-vi-chang-trai-ha-noi-5136675.html",
       "https://vnexpress.net/cuoc-song-cua-nguyen-mau-phim-lion-sau-14-nam-tim-thay-me-5137543.html",
       "https://vnexpress.net/ong-chu-56-tuoi-dat-khach-nho-nghe-cai-thue-5137443.html",
       "https://vnexpress.net/nguoi-gia-sap-bay-lua-con-nuoi-ai-5137384.html",
@@ -2732,7 +2730,9 @@
       "https://vnexpress.net/bo-viec-o-paris-chang-re-phap-khoi-nghiep-bang-com-me-nau-5152791.html",
       "https://vnexpress.net/do-thi-bien-lon-nhat-quang-ngai-mo-khong-gian-trai-nghiem-cuoi-nam-5153458.html",
       "https://vnexpress.net/cu-ba-92-tuoi-co-thoi-quen-ngu-20-tieng-moi-ngay-5153487.html",
-      "https://vnexpress.net/han-quoc-chon-biet-xau-ho-lam-cau-cua-nam-2026-5153396.html"
+      "https://vnexpress.net/han-quoc-chon-biet-xau-ho-lam-cau-cua-nam-2026-5153396.html",
+      "https://vnexpress.net/nghich-ly-con-gai-cham-cha-me-con-trai-chia-thua-ke-5153060.html",
+      "https://vnexpress.net/scg-trao-hoc-bong-hon-2-ty-dong-cho-hoc-sinh-sinh-vien-5153718.html"
     ]
   },
   "tam-su": {
