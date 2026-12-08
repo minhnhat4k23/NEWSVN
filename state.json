@@ -1,8 +1,6 @@
 {
   "thoi-su": {
     "seen": [
-      "https://vnexpress.net/thong-xe-cau-vom-thep-cao-nhat-quang-tri-5148315.html",
-      "https://vnexpress.net/di-doi-nguoi-dan-khoi-nha-tap-the-cu-sau-vu-no-o-ha-noi-5148377.html",
       "https://vnexpress.net/di-doi-hon-100-ho-dan-khoi-nha-tap-the-cu-sau-vu-no-o-ha-noi-5148377.html",
       "https://vnexpress.net/vu-no-khi-gas-o-ha-noi-nan-nhan-cay-cua-cuon-bo-ra-ngoai-5148362.html",
       "https://vnexpress.net/hai-nguoi-hy-sinh-cuu-nan-o-nha-trang-duoc-truy-tang-huan-chuong-dung-cam-5148247.html",
@@ -300,7 +298,9 @@
       "https://vnexpress.net/chinh-phu-yeu-cau-hoan-thien-che-do-luong-phu-cap-cong-chuc-5153488.html",
       "https://vnexpress.net/vi-sao-mua-dong-mien-bac-lai-nong-nhu-mua-he-5153456.html",
       "https://vnexpress.net/vong-xoay-tuyen-dung-giu-nguoi-giua-ap-luc-chi-phi-5152115.html",
-      "https://vnexpress.net/vong-xoay-tuyen-dung-nhan-cong-giua-ap-luc-chi-phi-5152115.html"
+      "https://vnexpress.net/vong-xoay-tuyen-dung-nhan-cong-giua-ap-luc-chi-phi-5152115.html",
+      "https://vnexpress.net/de-xuat-ha-nguong-cu-dan-du-hop-cai-tao-chung-cu-xuong-30-5153585.html",
+      "https://vnexpress.net/xu-phat-hanh-chinh-phai-huong-den-thay-doi-hanh-vi-5151485.html"
     ]
   },
   "the-gioi": {
@@ -609,7 +609,6 @@
   },
   "phap-luat": {
     "seen": [
-      "https://vnexpress.net/bo-me-ban-gai-cua-mr-pips-khong-duoc-tra-lai-tien-vang-bat-dong-san-5145083.html",
       "https://vnexpress.net/giam-doc-bi-bat-vi-khai-thac-trai-phep-638-000-m3-dat-5145310.html",
       "https://vnexpress.net/tong-giam-doc-cong-ty-redeyes-bi-bat-sau-vu-huy-dong-1-343-ty-dong-5145378.html",
       "https://vnexpress.net/long-tot-cua-nguoi-xa-la-giup-tu-nhan-chung-than-giai-oan-5145376.html",
@@ -908,7 +907,8 @@
       "https://vnexpress.net/vua-chay-xe-vua-danh-con-nguoi-cha-bi-cong-an-moi-lam-viec-5153485.html",
       "https://vnexpress.net/hang-xom-xay-nha-lam-nut-nha-toi-chu-hay-tho-phai-boi-thuong-5153434.html",
       "https://vnexpress.net/loi-noi-doi-cua-ba-ban-hoc-trong-vu-nu-sinh-mat-tich-hon-30-nam-5153433.html",
-      "https://vnexpress.net/nguoi-duoc-shark-thuy-xin-boi-thuong-thay-vua-nop-tien-gap-doi-shark-thuy-5153444.html"
+      "https://vnexpress.net/nguoi-duoc-shark-thuy-xin-boi-thuong-thay-vua-nop-tien-gap-doi-shark-thuy-5153444.html",
+      "https://vnexpress.net/chang-trai-an-do-bi-gia-dinh-ban-gai-bat-coc-danh-tu-vong-5153614.html"
     ]
   },
   "giao-duc": {
@@ -1521,7 +1521,6 @@
   },
   "kinh-doanh": {
     "seen": [
-      "https://vnexpress.net/nganh-tom-viet-nam-dat-muc-tieu-xuat-khau-4-7-ty-usd-5147435.html",
       "https://vnexpress.net/thu-tuong-chi-thi-kich-cau-tieu-dung-cuoi-nam-5147500.html",
       "https://vnexpress.net/pin-xe-cu-duoc-tai-su-dung-lam-he-thong-luu-tru-dien-5147488.html",
       "https://vnexpress.net/chinh-phu-yeu-cau-canh-bao-som-rui-ro-voi-nhom-hang-xuat-sieu-lon-5147531.html",
@@ -1820,7 +1819,8 @@
       "https://vnexpress.net/nguoi-dan-bot-de-tien-trong-tai-khoan-thanh-toan-5153366.html",
       "https://vnexpress.net/loat-ngan-hang-ha-chi-tieu-loi-nhuan-vi-giam-lai-suat-5153492.html",
       "https://vnexpress.net/elon-musk-mat-36-ty-usd-vi-thuong-vu-tesla-spacex-do-be-5153515.html",
-      "https://vnexpress.net/vcbneo-ung-dung-cong-nghe-nang-cao-nang-luc-quan-tri-5153368.html"
+      "https://vnexpress.net/vcbneo-ung-dung-cong-nghe-nang-cao-nang-luc-quan-tri-5153368.html",
+      "https://vnexpress.net/dac-san-sau-chit-dien-bien-gia-hon-trieu-dong-mot-kg-5153288.html"
     ]
   },
   "suc-khoe": {
@@ -3041,7 +3041,6 @@
   },
   "tam-su-2": {
     "seen": [
-      "https://vnexpress.net/ap-luc-30-phut-chay-dua-giua-gio-tan-lam-va-don-con-5133494.html",
       "https://vnexpress.net/bay-hoa-sua-trong-khoi-nghiep-khien-khach-hang-quay-lung-5133579.html",
       "https://vnexpress.net/ha-co-gi-chung-ta-phai-chay-bo-den-chet-5133493.html",
       "https://vnexpress.net/chay-marathon-de-khoe-chu-khong-phai-vuot-gioi-han-ban-than-5133493.html",
@@ -3340,7 +3339,8 @@
       "https://vnexpress.net/nen-mua-can-ho-hai-lan-cat-lo-400-trieu-hay-cho-giam-gia-nua-5152971.html",
       "https://vnexpress.net/nguoi-da-chet-bong-xuat-hien-o-tiem-tap-hoa-5153102.html",
       "https://vnexpress.net/nu-chu-nha-mang-xoi-xa-nguoi-do-oto-truoc-cua-vi-chua-cho-phep-5153380.html",
-      "https://vnexpress.net/tang-nuoc-luoc-ga-bi-mang-te-tat-5152205.html"
+      "https://vnexpress.net/tang-nuoc-luoc-ga-bi-mang-te-tat-5152205.html",
+      "https://vnexpress.net/thua-ke-the-vi-ba-chi-gai-hop-suc-gianh-180-m2-dat-thua-ke-cua-em-ut-5152803.html"
     ]
   }
 }
