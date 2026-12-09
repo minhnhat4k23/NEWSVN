@@ -305,9 +305,6 @@
   },
   "the-gioi": {
     "seen": [
-      "https://vnexpress.net/nhung-nguoi-my-chi-thay-kinh-te-tang-truong-tren-giay-5149126.html",
-      "https://vnexpress.net/mon-an-co-chiec-non-dep-duoc-ong-trump-khen-ngoi-o-apec-5149720.html",
-      "https://vnexpress.net/ong-zelensky-that-vong-khi-ong-trump-coi-ong-putin-la-ban-5149791.html",
       "https://vnexpress.net/thu-tuong-campuchia-den-viet-nam-5149818.html",
       "https://vnexpress.net/ukraine-tuyen-bo-tap-kich-nha-may-san-xuat-nhien-lieu-ten-lua-cua-nga-5149808.html",
       "https://vnexpress.net/co-che-lam-nen-suc-huy-diet-cua-ve-tinh-dau-dan-hat-nhan-5149262.html",
@@ -604,7 +601,10 @@
       "https://vnexpress.net/nguoi-goc-a-o-my-bat-an-sau-vu-dau-bep-bi-danh-chet-5154104.html",
       "https://vnexpress.net/loat-phao-ten-lua-phong-khong-nga-lan-dau-trung-bay-tai-viet-nam-5154164.html",
       "https://vnexpress.net/chatgpt-bi-to-tiep-tay-cho-nghi-pham-xa-sung-truong-hoc-canada-5153979.html",
-      "https://vnexpress.net/tiem-kich-trung-quoc-thoat-hiem-nho-huy-ha-canh-phut-chot-5154178.html"
+      "https://vnexpress.net/tiem-kich-trung-quoc-thoat-hiem-nho-huy-ha-canh-phut-chot-5154178.html",
+      "https://vnexpress.net/phat-hien-hang-tram-manh-xuong-nguoi-trong-hang-dong-tho-nhi-ky-5154329.html",
+      "https://vnexpress.net/iran-dong-cua-toan-quoc-mot-ngay-de-tiet-kiem-nang-luong-5154347.html",
+      "https://vnexpress.net/quoc-hoi-israel-bac-luat-ve-lua-chon-tham-phan-cua-ong-netanyahu-5154339.html"
     ]
   },
   "phap-luat": {
@@ -913,7 +913,6 @@
   },
   "giao-duc": {
     "seen": [
-      "https://vnexpress.net/nhieu-giao-vien-hop-dong-bi-treo-luong-tu-thang-6-5140422.html",
       "https://vnexpress.net/10-truong-co-nhieu-hoc-sinh-do-dai-hoc-cong-nghe-ky-thuat-tp-hcm-5141753.html",
       "https://vnexpress.net/danh-sach-giai-nhat-khoa-hoc-va-cong-nghe-sinh-vien-2026-5141874.html",
       "https://vnexpress.net/bo-truong-giao-duc-va-dao-tao-lam-ro-cac-quy-dinh-khi-giao-dai-hoc-tu-xet-giao-su-pho-giao-su-5141952.html",
@@ -1212,12 +1211,12 @@
       "https://vnexpress.net/lich-thi-hoc-ky-i-theo-de-chung-cua-cac-tinh-thanh-pho-cap-nhat-den-9-12-5150387.html",
       "https://vnexpress.net/trung-tam-anh-ngu-ames-da-nang-hoat-dong-chui-5154233.html",
       "https://vnexpress.net/lan-song-thue-chung-cu-lam-ky-tuc-xa-dai-hoc-5125758.html",
-      "https://vnexpress.net/giao-su-nguoi-phap-tu-ai-cap-sang-viet-nam-lam-hieu-truong-dai-hoc-5154275.html"
+      "https://vnexpress.net/giao-su-nguoi-phap-tu-ai-cap-sang-viet-nam-lam-hieu-truong-dai-hoc-5154275.html",
+      "https://vnexpress.net/bon-nam-sinh-lop-6-cung-nhay-xuong-ho-cuu-ban-5154356.html"
     ]
   },
   "khoa-hoc-cong-nghe": {
     "seen": [
-      "https://vnexpress.net/nganh-xay-dung-chuyen-doi-mo-hinh-tang-truong-dua-tren-khoa-hoc-cong-nghe-5145268.html",
       "https://vnexpress.net/may-bay-cho-hang-khong-nguoi-lai-lon-nhat-the-gioi-5145368.html",
       "https://vnexpress.net/vat-lieu-dac-biet-phu-quanh-tau-vu-tru-cua-elon-musk-5145325.html",
       "https://vnexpress.net/buoc-tiep-cua-spacex-sau-khi-bat-tang-tren-ten-lua-starship-5145280.html",
@@ -1516,7 +1515,8 @@
       "https://vnexpress.net/fpt-telecom-international-bat-dau-phan-phoi-internet-ve-tinh-starlink-5154110.html",
       "https://vnexpress.net/mo-hinh-giup-robot-hinh-nguoi-nem-bong-ro-chinh-xac-100-5153631.html",
       "https://vnexpress.net/ve-tinh-my-chup-ben-trong-may-bay-vu-tru-tuyet-mat-trung-quoc-5154146.html",
-      "https://vnexpress.net/huawei-watch-d3-smartwatch-ho-tro-theo-doi-tim-mach-5153932.html"
+      "https://vnexpress.net/huawei-watch-d3-smartwatch-ho-tro-theo-doi-tim-mach-5153932.html",
+      "https://vnexpress.net/iphone-chiem-mot-nua-doanh-thu-smartphone-toan-cau-5154261.html"
     ]
   },
   "kinh-doanh": {
