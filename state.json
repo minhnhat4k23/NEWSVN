@@ -1,10 +1,6 @@
 {
   "thoi-su": {
     "seen": [
-      "https://vnexpress.net/cau-hong-ha-sau-hon-mot-nam-thi-cong-5150978.html",
-      "https://vnexpress.net/phao-tu-hanh-banh-xich-noi-dia-ra-mat-tai-trien-lam-quoc-phong-5151113.html",
-      "https://vnexpress.net/quang-ngai-di-doi-200-nguoi-khi-phat-hien-vet-nut-nui-5151258.html",
-      "https://vnexpress.net/noi-lo-van-tai-duong-sat-tu-ga-ha-noi-chuyen-ve-phu-xuyen-5150952.html",
       "https://vnexpress.net/vietnam-airlines-vietjet-vietravel-de-xuat-lui-khai-thac-thuong-mai-o-long-thanh-5151297.html",
       "https://vnexpress.net/90-tram-khi-tuong-lap-ky-luc-nhiet-do-trong-thang-11-5151311.html",
       "https://vnexpress.net/oto-16-cho-chay-ngun-ngut-truoc-cho-ben-thanh-5151379.html",
@@ -300,7 +296,11 @@
       "https://vnexpress.net/loat-resort-hoang-tan-doc-bien-ke-ga-5155746.html",
       "https://vnexpress.net/tp-hcm-tiep-thu-moi-y-kien-de-hoan-chinh-he-thong-kpi-5156192.html",
       "https://vnexpress.net/nhiep-chinh-vuong-gyalwa-dokhampa-tro-lai-viet-nam-don-nam-moi-5156164.html",
-      "https://vnexpress.net/ra-mat-bo-sach-18-cuon-cua-dai-tuong-vo-nguyen-giap-5156217.html"
+      "https://vnexpress.net/ra-mat-bo-sach-18-cuon-cua-dai-tuong-vo-nguyen-giap-5156217.html",
+      "https://vnexpress.net/thu-tuong-muon-da-nang-thanh-trung-tam-kinh-te-dong-nam-a-5156301.html",
+      "https://vnexpress.net/thu-tuong-yeu-cau-nghien-cuu-giam-phat-tien-voi-loi-giao-thong-nhe-5156298.html",
+      "https://vnexpress.net/8-tuyen-duong-sat-ket-noi-san-bay-gia-binh-5156282.html",
+      "https://vnexpress.net/cuc-csgt-gui-du-lieu-vi-pham-giao-thong-ve-xa-phuong-5156269.html"
     ]
   },
   "the-gioi": {
@@ -609,9 +609,6 @@
   },
   "phap-luat": {
     "seen": [
-      "https://vnexpress.net/nu-tiep-vien-hang-khong-thoat-cao-buoc-ma-tuy-du-hanh-ly-chua-mot-kg-heroin-5147972.html",
-      "https://vnexpress.net/pho-giam-doc-bi-khoi-to-vi-do-580-tan-chat-thai-ra-moi-truong-5148191.html",
-      "https://vnexpress.net/chu-tich-cong-ty-thanh-nien-phai-boi-thuong-hon-1-000-ty-dong-cho-pvcombank-5148188.html",
       "https://vnexpress.net/tam-nhan-vien-y-te-bi-dieu-tra-sau-vu-dung-goi-de-mat-benh-nhan-5148216.html",
       "https://vnexpress.net/camera-lat-tay-nu-giao-vien-duoc-gia-dinh-tin-tuong-o-australia-5148220.html",
       "https://vnexpress.net/nhom-thanh-thieu-nien-xit-hoi-cay-nguoi-di-duong-o-tp-hcm-5148243.html",
@@ -908,7 +905,10 @@
       "https://vnexpress.net/tu-loi-hua-dau-tu-vao-nhat-nam-khong-bao-gio-mat-den-vu-lua-5-000-ty-dong-5155890.html",
       "https://vnexpress.net/dan-canh-bi-cong-an-bat-de-chia-tay-ban-gai-lo-vu-buon-lau-vang-5156067.html",
       "https://vnexpress.net/them-5-truong-hop-duoc-mien-trach-nhiem-hinh-su-theo-luat-moi-5155920.html",
-      "https://vnexpress.net/bo-mac-con-hon-30-nam-nguoi-cha-doi-phung-duong-khi-bi-dot-quy-5156289.html"
+      "https://vnexpress.net/bo-mac-con-hon-30-nam-nguoi-cha-doi-phung-duong-khi-bi-dot-quy-5156289.html",
+      "https://vnexpress.net/canh-sat-pho-dien-cong-nghe-khac-che-uav-mang-thuoc-no-5156286.html",
+      "https://vnexpress.net/tat-son-nha-cua-chong-de-gay-ap-luc-doi-no-vo-song-ly-than-5156309.html",
+      "https://vnexpress.net/loi-khai-cua-nhom-nguoi-hanh-hung-csgt-5156331.html"
     ]
   },
   "giao-duc": {
@@ -1217,7 +1217,6 @@
   },
   "khoa-hoc-cong-nghe": {
     "seen": [
-      "https://vnexpress.net/hon-100-trieu-cua-do-tren-dao-giang-sinh-lu-luot-di-cu-5147515.html",
       "https://vnexpress.net/tai-sao-dan-nong-dieu-hoa-co-the-phat-no-5144290.html",
       "https://vnexpress.net/may-cham-soc-mat-thong-minh-gia-12-9-trieu-dong-5147493.html",
       "https://vnexpress.net/co-nen-mua-may-giat-tu-dong-them-nuoc-giat-xa-5147539.html",
@@ -1516,7 +1515,8 @@
       "https://vnexpress.net/neuralese-va-noi-lo-khi-ai-noi-chuyen-bang-ngon-ngu-rieng-5155759.html",
       "https://vnexpress.net/pho-chu-tich-apple-chia-se-ly-do-siri-ai-co-tieng-viet-sau-hai-thang-5155954.html",
       "https://vnexpress.net/gan-80-co-quan-chinh-phu-my-bi-hacker-dung-ai-tan-cong-5156136.html",
-      "https://vnexpress.net/ai-sao-nhang-viec-tan-cong-mang-do-mai-choi-game-5156111.html"
+      "https://vnexpress.net/ai-sao-nhang-viec-tan-cong-mang-do-mai-choi-game-5156111.html",
+      "https://vnexpress.net/phong-thi-nghiem-dong-goi-vi-mach-tien-tien-bat-dau-van-hanh-5156325.html"
     ]
   },
   "kinh-doanh": {
