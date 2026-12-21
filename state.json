@@ -1,9 +1,6 @@
 {
   "thoi-su": {
     "seen": [
-      "https://vnexpress.net/dong-nai-tinh-dieu-chinh-dia-gioi-15-phuong-xa-lap-khu-kinh-te-dac-biet-5153098.html",
-      "https://vnexpress.net/tp-hcm-lan-dau-thu-ngan-sach-vuot-mot-trieu-ty-dong-5153150.html",
-      "https://vnexpress.net/viet-nam-uu-tien-tang-nang-suat-tai-apec-2027-5153197.html",
       "https://vnexpress.net/nhieu-huong-di-qua-nut-giao-an-phu-thay-doi-5153212.html",
       "https://vnexpress.net/ha-noi-thay-gan-2-300-bien-ten-duong-pho-theo-mau-moi-5153180.html",
       "https://vnexpress.net/giua-dong-mien-bac-nong-ky-luc-5153246.html",
@@ -300,13 +297,14 @@
       "https://vnexpress.net/nguoi-dan-ong-ket-5-ngay-duoi-gam-cau-keu-cuu-nhung-khong-ai-nghe-5158418.html",
       "https://vnexpress.net/tau-hang-mac-can-hon-40-ngay-o-sa-huynh-thung-buong-may-nguy-co-tran-dau-5158541.html",
       "https://vnexpress.net/xe-tai-cuon-nu-sinh-huc-do-cong-trung-tam-hoi-nghi-5158588.html",
-      "https://vnexpress.net/khoi-da-hon-mot-tan-roi-xuong-deo-khanh-le-5158609.html"
+      "https://vnexpress.net/khoi-da-hon-mot-tan-roi-xuong-deo-khanh-le-5158609.html",
+      "https://vnexpress.net/xa-o-ha-noi-giai-toa-335-mo-gia-5158601.html",
+      "https://vnexpress.net/ngu-dan-gia-lai-cau-duoc-ca-ngu-hon-215-kg-5158616.html",
+      "https://vnexpress.net/chay-du-doi-tai-cay-xang-o-tp-hcm-5158624.html"
     ]
   },
   "the-gioi": {
     "seen": [
-      "https://vnexpress.net/my-truy-to-nhom-doanh-nhan-voi-cao-buoc-tuon-chip-ai-sang-trung-quoc-5153944.html",
-      "https://vnexpress.net/my-cao-buoc-nhom-doanh-nhan-lien-quan-den-megaspeed-tuon-chip-ai-sang-trung-quoc-5153944.html",
       "https://vnexpress.net/tu-dai-su-tai-lhq-den-dau-si-truyen-thong-cho-ong-trump-5153083.html",
       "https://vnexpress.net/giam-doc-truyen-thong-mau-chien-cua-ong-trump-se-roi-nha-trang-5153948.html",
       "https://vnexpress.net/nha-choc-troi-tai-thu-do-arab-saudi-bi-houthi-tap-kich-5153964.html",
@@ -604,12 +602,13 @@
       "https://vnexpress.net/can-canh-f-16-ukraine-thung-lo-lon-vi-chan-uav-nga-5158447.html",
       "https://vnexpress.net/chau-au-thap-thom-khi-my-nga-thao-luan-kien-truc-an-ninh-moi-5158250.html",
       "https://vnexpress.net/thu-tuong-le-minh-hung-tiep-chu-tich-chinh-hiep-toan-quoc-trung-quoc-5158475.html",
-      "https://vnexpress.net/my-thuc-day-siet-luat-xuat-khau-chip-trung-quoc-tuyen-bo-se-phan-ung-5158554.html"
+      "https://vnexpress.net/my-thuc-day-siet-luat-xuat-khau-chip-trung-quoc-tuyen-bo-se-phan-ung-5158554.html",
+      "https://vnexpress.net/nguoi-roi-my-lan-dau-vuot-so-nguoi-den-trong-hon-70-nam-5157865.html",
+      "https://vnexpress.net/cuoc-song-o-ngoi-lang-lanh-nhat-the-gioi-5158577.html"
     ]
   },
   "phap-luat": {
     "seen": [
-      "https://vnexpress.net/shark-thuy-pha-san-nhung-con-tri-tue-ra-tu-se-lai-kinh-doanh-de-den-tien-5150929.html",
       "https://vnexpress.net/hai-phu-nu-bi-ban-lua-3-ty-dong-dem-danh-bac-5150971.html",
       "https://vnexpress.net/nho-ba-truong-my-lan-tac-dong-vay-4-000-ty-dong-chu-tich-bmc-bi-truy-to-5150972.html",
       "https://vnexpress.net/can-bo-ngan-hang-lua-nhieu-nguoi-vi-thua-vang-ao-ca-do-5150980.html",
@@ -908,7 +907,8 @@
       "https://vnexpress.net/tai-xe-tong-xe-khien-be-trai-tu-vong-sau-khi-mac-o-nap-ca-po-5158412.html",
       "https://vnexpress.net/tien-boi-thuong-dat-lien-tuc-do-ve-ke-toan-truong-tham-o-hon-54-ty-dong-5158514.html",
       "https://vnexpress.net/chiec-dien-thoai-bo-quen-to-cao-hanh-vi-xam-hai-con-gai-nguoi-tinh-5158576.html",
-      "https://vnexpress.net/cuu-chuyen-vien-bi-cao-buoc-lua-chay-du-an-o-can-gio-5158556.html"
+      "https://vnexpress.net/cuu-chuyen-vien-bi-cao-buoc-lua-chay-du-an-o-can-gio-5158556.html",
+      "https://vnexpress.net/kiem-tra-bar-aplus-sai-gon-canh-sat-lan-ra-duong-day-ma-tuy-hon-1-100-nguoi-5158627.html"
     ]
   },
   "giao-duc": {
@@ -1217,7 +1217,6 @@
   },
   "khoa-hoc-cong-nghe": {
     "seen": [
-      "https://vnexpress.net/nvidia-yeu-cau-doi-tac-dung-chuyen-chip-den-bon-nuoc-dong-nam-a-5149453.html",
       "https://vnexpress.net/viet-nam-co-them-trung-tam-du-lieu-dat-du-ba-chuan-quoc-te-5149565.html",
       "https://vnexpress.net/nha-may-san-xuat-ve-tinh-lon-nhat-chau-au-khanh-thanh-5149561.html",
       "https://vnexpress.net/khao-sat-su-hai-long-cua-nguoi-dan-voi-dich-vu-hanh-chinh-cong-5149710.html",
@@ -1516,12 +1515,12 @@
       "https://vnexpress.net/cac-ceo-cong-nghe-mac-gi-mua-dong-nam-nay-5158402.html",
       "https://vnexpress.net/gioi-lap-trinh-viet-xao-tron-vi-ai-nam-2026-5156280.html",
       "https://vnexpress.net/san-pham-tiem-nang-hang-muc-moi-cua-tech-awards-2026-5158438.html",
-      "https://vnexpress.net/ai-cua-openai-ket-hon-co-con-ngoai-kich-ban-thu-nghiem-5158446.html"
+      "https://vnexpress.net/ai-cua-openai-ket-hon-co-con-ngoai-kich-ban-thu-nghiem-5158446.html",
+      "https://vnexpress.net/loat-nuoc-chau-a-chay-dua-dua-robot-vao-doi-song-5158620.html"
     ]
   },
   "kinh-doanh": {
     "seen": [
-      "https://vnexpress.net/cach-tang-hieu-qua-quang-cao-trong-cac-toa-nha-5151837.html",
       "https://vnexpress.net/gia-usd-ngan-hang-cao-ky-luc-5151817.html",
       "https://vnexpress.net/vietnam-airlines-lap-cu-dup-giai-thuong-thong-tin-doi-ngoai-5151922.html",
       "https://vnexpress.net/tu-duy-tien-bac-warren-buffett-de-lai-cho-con-5151885.html",
@@ -1820,14 +1819,12 @@
       "https://vnexpress.net/247express-dau-tu-doi-xe-don-cao-diem-van-chuyen-cuoi-nam-5158454.html",
       "https://vnexpress.net/xuat-nhap-khau-2026-uoc-dat-ky-luc-1-255-ty-usd-5158492.html",
       "https://vnexpress.net/vn-index-xuong-day-9-thang-sau-chuoi-giam-lien-tuc-5158542.html",
-      "https://vnexpress.net/thu-tuong-ke-chuyen-dam-phan-thuong-mai-voi-my-luc-nua-dem-5158607.html"
+      "https://vnexpress.net/thu-tuong-ke-chuyen-dam-phan-thuong-mai-voi-my-luc-nua-dem-5158607.html",
+      "https://vnexpress.net/nhung-ty-phu-kiem-nhieu-tien-nhat-the-gioi-nam-2026-5158540.html"
     ]
   },
   "suc-khoe": {
     "seen": [
-      "https://vnexpress.net/nen-do-huyet-ap-tay-trai-hay-phai-5155417.html",
-      "https://vnexpress.net/nhip-tim-co-gai-dap-180-lan-moi-phut-5155731.html",
-      "https://vnexpress.net/phau-thuat-noi-soi-mot-cong-dieu-tri-ung-thu-phoi-5155730.html",
       "https://vnexpress.net/thieu-nu-17-tuoi-nuot-chung-dien-thoai-vi-so-me-phat-hien-goi-cho-ban-trai-5155522.html",
       "https://vnexpress.net/dieu-gi-xay-ra-voi-gan-khi-uong-do-ngot-buoi-sang-5155729.html",
       "https://vnexpress.net/thanh-an-2-7-trieu-follow-thua-nhan-nho-sach-thuc-an-sau-ong-kinh-5155535.html",
@@ -2124,7 +2121,10 @@
       "https://vnexpress.net/an-trung-thoi-diem-nao-tot-cho-suc-khoe-5158256.html",
       "https://vnexpress.net/5-dau-hieu-ung-thu-hach-giai-doan-cuoi-5158352.html",
       "https://vnexpress.net/dieu-gi-xay-ra-voi-duong-ruot-khi-an-mang-tay-song-5158329.html",
-      "https://vnexpress.net/sai-lam-mac-am-khien-co-the-cang-ret-buot-de-tang-huyet-ap-5158439.html"
+      "https://vnexpress.net/sai-lam-mac-am-khien-co-the-cang-ret-buot-de-tang-huyet-ap-5158439.html",
+      "https://vnexpress.net/danh-rang-thieu-nu-15-tuoi-nuot-ca-ban-chai-5158598.html",
+      "https://vnexpress.net/thuc-uong-buoi-toi-duoc-chuyen-gia-ung-thu-cham-diem-cao-nhat-5157998.html",
+      "https://vnexpress.net/5-duong-chat-giup-duy-tri-suc-khoe-phoi-5158371.html"
     ]
   },
   "du-lich": {
@@ -2737,7 +2737,6 @@
   },
   "tam-su": {
     "seen": [
-      "https://vnexpress.net/co-tinh-cam-dac-biet-voi-thay-giao-hon-17-tuoi-5140338.html",
       "https://vnexpress.net/toi-hoi-han-vi-da-gap-lai-nguoi-yeu-cu-sau-14-nam-5140295.html",
       "https://vnexpress.net/con-gan-hai-tuoi-toi-van-chua-dam-noi-cho-gia-dinh-biet-5139764.html",
       "https://vnexpress.net/con-gai-rieng-tuoi-teen-cua-chong-trom-tien-va-trang-suc-cua-toi-5140593.html",
@@ -3036,7 +3035,8 @@
       "https://vnexpress.net/sau-20-nam-hanh-phuc-cuoi-cung-toi-cung-bi-chong-phan-boi-5158025.html",
       "https://vnexpress.net/vo-giu-tien-khi-di-du-lich-toi-can-gi-phai-xin-co-ay-moi-dua-5158308.html",
       "https://vnexpress.net/con-chung-toi-5-thang-tuoi-nhung-ban-gai-chua-co-y-dinh-cuoi-5158400.html",
-      "https://vnexpress.net/nguoi-toi-yeu-van-muon-gap-thuong-xuyen-nhung-dung-dat-nang-dieu-gi-5158480.html"
+      "https://vnexpress.net/nguoi-toi-yeu-van-muon-gap-thuong-xuyen-nhung-dung-dat-nang-dieu-gi-5158480.html",
+      "https://vnexpress.net/ban-trai-danh-gia-toi-de-dai-vi-tung-song-chung-voi-nguoi-yeu-cu-5158151.html"
     ]
   },
   "tam-su-2": {
