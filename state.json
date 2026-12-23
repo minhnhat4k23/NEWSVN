@@ -305,9 +305,6 @@
   },
   "the-gioi": {
     "seen": [
-      "https://vnexpress.net/nvidia-giam-luong-jensen-huang-con-1-usd-sau-be-boi-tinh-ai-5154450.html",
-      "https://vnexpress.net/tong-tu-lenh-campuchia-cam-to-chuc-dam-cuoi-trong-can-cu-quan-su-5154435.html",
-      "https://vnexpress.net/nguoi-syria-that-vong-sau-hai-nam-lat-do-chinh-quyen-assad-5153985.html",
       "https://vnexpress.net/campuchia-siet-an-ninh-doanh-trai-cam-lam-dam-cuoi-trong-can-cu-5154435.html",
       "https://vnexpress.net/me-xach-sung-den-truong-ban-chet-hai-ban-hoc-cua-con-5154491.html",
       "https://vnexpress.net/nga-chan-am-muu-mua-chuoc-phi-cong-cuop-truc-thang-quan-su-5154499.html",
@@ -604,12 +601,14 @@
       "https://vnexpress.net/tham-phan-xuc-dong-khi-tra-tu-do-cho-nguoi-ngoi-tu-oan-gan-20-nam-5158803.html",
       "https://vnexpress.net/cuoc-chien-thua-ke-sau-cai-chet-cua-ty-phu-tien-so-32-tuoi-5159065.html",
       "https://vnexpress.net/ba-ngo-phuong-ly-chiem-nguong-bo-suu-tap-ao-dai-du-le-hoi-pho-o-thai-lan-5159071.html",
-      "https://vnexpress.net/cuc-dien-chien-su-nga-ukraine-nam-2027-5158680.html"
+      "https://vnexpress.net/cuc-dien-chien-su-nga-ukraine-nam-2027-5158680.html",
+      "https://vnexpress.net/trieu-tien-canh-bao-dua-nhat-ban-vao-tam-ngam-5159088.html",
+      "https://vnexpress.net/thanh-pho-lon-thu-7-ukraine-nguy-co-bi-nga-cat-doi-5158969.html",
+      "https://vnexpress.net/nga-tap-kich-kiev-bang-loat-ten-lua-dan-dao-5159092.html"
     ]
   },
   "phap-luat": {
     "seen": [
-      "https://vnexpress.net/tuoi-gia-trang-tay-cua-nhung-nguoi-trot-tin-shark-thuy-5150891.html",
       "https://vnexpress.net/vi-sao-tap-doan-giao-duc-cua-shark-thuy-ghi-nhan-70-doanh-thu-tu-ban-the-dien-thoai-5151198.html",
       "https://vnexpress.net/tong-nga-csgt-roi-bo-tron-tai-xe-oto-bi-truy-tim-5151333.html",
       "https://vnexpress.net/shark-thuy-kiep-nay-khong-tra-het-no-thi-nhieu-kiep-sau-tra-5151319.html",
@@ -908,7 +907,8 @@
       "https://vnexpress.net/cuoc-tau-thoat-bat-thanh-cua-2-nguoi-han-quoc-sat-hai-ong-chu-o-cao-oc-tp-hcm-5158931.html",
       "https://vnexpress.net/thu-tuong-thanh-tra-da-canh-bao-ma-van-vi-pham-la-tinh-tiet-tang-nang-5159039.html",
       "https://vnexpress.net/loi-cuoi-cua-nu-sinh-16-tuoi-vach-mat-co-ban-cuong-ghen-5159030.html",
-      "https://vnexpress.net/nhung-cuu-lanh-dao-lien-tiep-ra-toa-trong-hai-dai-an-nganh-thep-5158871.html"
+      "https://vnexpress.net/nhung-cuu-lanh-dao-lien-tiep-ra-toa-trong-hai-dai-an-nganh-thep-5158871.html",
+      "https://vnexpress.net/26-nguoi-duoc-tiep-nhan-o-tp-hcm-sau-khi-bi-my-truc-xuat-5159081.html"
     ]
   },
   "giao-duc": {
@@ -1217,8 +1217,6 @@
   },
   "khoa-hoc-cong-nghe": {
     "seen": [
-      "https://vnexpress.net/cho-robot-chiu-nong-1-000-do-c-nho-mac-ao-chong-chay-5150126.html",
-      "https://vnexpress.net/startup-bo-kiem-tra-tuyen-dung-tai-nha-vi-ung-vien-lam-dung-ai-5150187.html",
       "https://vnexpress.net/vinh-danh-114-sang-kien-khoa-hoc-cong-nghe-trong-giao-duc-5150230.html",
       "https://vnexpress.net/doi-robot-hinh-nguoi-phan-loai-1-500-buu-kien-moi-gio-5150240.html",
       "https://vnexpress.net/khoi-cong-nha-may-chip-ban-dan-va-robot-tai-hung-yen-5150263.html",
@@ -1516,7 +1514,9 @@
       "https://vnexpress.net/luong-it-viet-giam-o-cap-quan-ly-tang-voi-nguoi-nhieu-kinh-nghiem-5159014.html",
       "https://vnexpress.net/spacex-lap-ky-tich-lan-dau-bat-thanh-cong-ca-hai-tang-ten-lua-starship-5159085.html",
       "https://vnexpress.net/spacex-lan-dau-bat-kep-thanh-cong-hai-tang-ten-lua-starship-5159085.html",
-      "https://vnexpress.net/viet-nam-co-gan-30-trieu-thue-bao-5g-5158692.html"
+      "https://vnexpress.net/viet-nam-co-gan-30-trieu-thue-bao-5g-5158692.html",
+      "https://vnexpress.net/gioi-chuyen-gia-lo-ngai-con-nguoi-chua-hieu-cach-ai-hoat-dong-5158422.html",
+      "https://vnexpress.net/ceo-microsoft-chi-trich-cong-ty-ai-kiem-loi-tu-an-ninh-mang-5159051.html"
     ]
   },
   "kinh-doanh": {
