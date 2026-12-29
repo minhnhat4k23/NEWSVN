@@ -1,8 +1,6 @@
 {
   "thoi-su": {
     "seen": [
-      "https://vnexpress.net/nha-tai-dinh-cu-truong-dinh-du-kien-gia-37-39-trieu-dong-m2-5155640.html",
-      "https://vnexpress.net/bay-tuyen-pho-ha-noi-duoc-xen-via-he-de-giam-un-tac-5155230.html",
       "https://vnexpress.net/doi-moi-cuoc-truong-chinh-vuot-thoat-giao-dieu-5154682.html",
       "https://vnexpress.net/bo-ke-tai-diem-nong-sat-lo-song-tien-truoc-ngay-hoan-thanh-5155543.html",
       "https://vnexpress.net/chay-7-xe-dau-keo-o-hai-phong-5155815.html",
@@ -300,7 +298,9 @@
       "https://vnexpress.net/moi-can-bo-cong-chuc-co-mot-ho-so-dien-tu-5161459.html",
       "https://vnexpress.net/hang-khong-viet-nam-vuot-moc-dieu-hanh-mot-trieu-chuyen-bay-5161517.html",
       "https://vnexpress.net/da-nang-dieu-dong-bo-nhiem-56-can-bo-5161515.html",
-      "https://vnexpress.net/xe-dau-keo-chen-ep-oto-con-cao-toc-tp-hcm-trung-luong-5161550.html"
+      "https://vnexpress.net/xe-dau-keo-chen-ep-oto-con-cao-toc-tp-hcm-trung-luong-5161550.html",
+      "https://vnexpress.net/bi-phat-12-5-trieu-dong-vi-tung-tin-sa-pa-co-tuyet-5161571.html",
+      "https://vnexpress.net/phat-hien-178-vien-dan-trong-ho-chon-liet-si-5161573.html"
     ]
   },
   "the-gioi": {
@@ -1217,7 +1217,6 @@
   },
   "khoa-hoc-cong-nghe": {
     "seen": [
-      "https://vnexpress.net/nu-giao-su-cambridge-dat-nen-mong-cong-nghe-pin-sac-sieu-toc-5151154.html",
       "https://vnexpress.net/linh-robot-tac-chien-cung-bay-soi-may-5152521.html",
       "https://vnexpress.net/ai-thoi-tiet-giup-trung-tam-du-lieu-trung-quoc-giam-chi-phi-dien-5151605.html",
       "https://vnexpress.net/mu-doi-dau-giup-tang-10-toc-do-hoc-tap-5152089.html",
@@ -1516,7 +1515,8 @@
       "https://vnexpress.net/iphone-20-pro-co-the-rong-hon-va-pin-lon-hon-5161221.html",
       "https://vnexpress.net/hang-chip-nho-cxmt-thoat-danh-sach-den-cua-lau-nam-goc-5161358.html",
       "https://vnexpress.net/trung-quoc-thu-nghiem-dua-gap-ten-lua-100-tan-5161413.html",
-      "https://vnexpress.net/hon-70-nguoi-viet-co-chu-ky-so-5161418.html"
+      "https://vnexpress.net/hon-70-nguoi-viet-co-chu-ky-so-5161418.html",
+      "https://vnexpress.net/hai-sinh-vien-hack-thanh-cong-ang-ten-starlink-5161534.html"
     ]
   },
   "kinh-doanh": {
@@ -1825,11 +1825,6 @@
   },
   "suc-khoe": {
     "seen": [
-      "https://vnexpress.net/thuoc-huyet-ap-tram-cam-va-rung-toc-anh-huong-sinh-ly-nam-the-nao-5158162.html",
-      "https://vnexpress.net/so-nguoi-ngo-doc-sau-an-banh-mi-banh-bao-o-ha-tinh-tang-len-56-5158649.html",
-      "https://vnexpress.net/mot-nam-y-te-viet-nam-voi-nhung-thay-doi-anh-huong-toan-dan-5158064.html",
-      "https://vnexpress.net/4-mon-an-sang-giup-nguoi-trung-nien-duy-tri-suc-khoe-5157992.html",
-      "https://vnexpress.net/bac-si-da-lieu-canh-bao-hiem-hoa-tu-quan-ao-hang-thung-5157292.html",
       "https://vnexpress.net/he-thong-y-te-lech-tai-5154305.html",
       "https://vnexpress.net/gout-cap-viem-tuy-lien-cau-lon-rinh-rap-sau-bua-tiec-tat-nien-5156667.html",
       "https://vnexpress.net/me-mang-mau-hiem-con-nguy-co-bat-dong-nhom-mau-5158682.html",
@@ -2124,12 +2119,16 @@
       "https://vnexpress.net/viem-xoang-tan-cong-len-mat-be-trai-14-tuoi-gay-ap-xe-5161241.html",
       "https://vnexpress.net/tai-sao-trat-khop-vai-tai-phat-5161471.html",
       "https://vnexpress.net/6-cach-giup-phu-nu-can-bang-noi-tiet-to-tu-nhien-5161364.html",
-      "https://vnexpress.net/vi-sao-thuong-xuyen-chong-mat-khi-cui-nguoi-5161344.html"
+      "https://vnexpress.net/vi-sao-thuong-xuyen-chong-mat-khi-cui-nguoi-5161344.html",
+      "https://vnexpress.net/uong-ruou-co-chong-lanh-5160934.html",
+      "https://vnexpress.net/vet-bot-sui-nhu-mun-coc-tren-da-thieu-nien-5161469.html",
+      "https://vnexpress.net/benh-tay-chan-mieng-co-lay-khi-ngoi-chung-ghe-da-5161346.html",
+      "https://vnexpress.net/meo-giup-giam-dau-da-day-ban-dem-5161311.html",
+      "https://vnexpress.net/6-cach-an-uong-co-the-giam-mo-noi-tang-5161268.html"
     ]
   },
   "du-lich": {
     "seen": [
-      "https://vnexpress.net/ly-do-du-thuyen-du-nhieu-tai-tieng-van-dat-tour-5146379.html",
       "https://vnexpress.net/vi-sao-du-thuyen-du-nhieu-tai-tieng-van-dat-tour-5146379.html",
       "https://vnexpress.net/10-mon-ngon-nhat-chau-a-5146932.html",
       "https://vnexpress.net/xep-hang-check-in-cay-hong-o-lo-lo-chai-5146144.html",
@@ -2428,7 +2427,8 @@
       "https://vnexpress.net/hang-khong-gia-re-dong-nam-a-lao-dao-nguy-co-day-gia-ve-tang-5161042.html",
       "https://vnexpress.net/5-diem-den-tai-viet-nam-hut-khach-nga-dip-nam-moi-2027-5161399.html",
       "https://vnexpress.net/10-quoc-gia-du-lich-dat-va-re-nhat-the-gioi-2026-5161059.html",
-      "https://vnexpress.net/tang-gia-ve-tham-quan-thanh-dia-my-son-5161568.html"
+      "https://vnexpress.net/tang-gia-ve-tham-quan-thanh-dia-my-son-5161568.html",
+      "https://vnexpress.net/ben-trong-san-bay-dep-nhat-the-gioi-o-campuchia-5161329.html"
     ]
   },
   "gia-dinh": {
